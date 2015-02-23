@@ -1,6 +1,8 @@
-#How to set up filtering for your home or office.
-
 This is a tutorial to describe how to set up your network to allow filtering in your home or office.
+
+This is a router technique, not software you run on your computer. As a result, it will be effective for every computer on your network, no matter what the settings are for those computers.  
+
+In general, this is the most complete solution available for filtering objectionable content or pornography on your home network. 
 
 It uses a combination of DD-WRT and OpenDNS.
 
