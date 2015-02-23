@@ -4,10 +4,9 @@ This page assumes you have decided to be bold, and not buy a Buffalo Tech router
 
 
 1. Choose a router.
-You have 3 basic options:
-a. Use a router you already own
-b. Buy a router online
-c. Buy a router in a store.
+  1. Use a router you already own
+  2. Buy a router online
+  3. Buy a router in a store.
 
 a. Look to see if the router (that you already own) model and version number is on the supported list:
 Make sure you look to see that the VERSION of your router is supported. The version number is usually printed on the bottom or back of the router, next to the model number.
