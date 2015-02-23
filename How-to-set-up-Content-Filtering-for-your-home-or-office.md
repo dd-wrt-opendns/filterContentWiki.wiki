@@ -1,11 +1,10 @@
-Welcome to the filterContentWiki wiki!
-
-
-How to set up filtering for your home or office:
+#How to set up filtering for your home or office.
 
 This is a tutorial to describe how to set up your network to allow filtering in your home or office.
 
 It uses a combination of DD-WRT and OpenDNS.
+
+##Introduction
 
 DD-WRT is firmware for your router that makes it more powerful, in particular on how it handles filtering and forwarding of data.
 
