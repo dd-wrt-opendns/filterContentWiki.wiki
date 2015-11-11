@@ -74,6 +74,10 @@ Not all routers support DD-WRT. You can use this table to see if your router is 
 
 http://www.dd-wrt.com/site/support/router-database
 
+Or buy a recommended router:
+
+http://www.dd-wrt.com/wiki/index.php/Firmware_FAQ#Which_router_should_I_buy.3F
+
 Make sure you type in the router type and version number correctly- I bought a Linksys WRT54G once, and it was version v7.0 which is the only version that isn't supported. Frustrating.
 
 The instructions for installing DD-WRT vary per router type. Some of the instructions are very clear, and for other models, less so. My advice is, if you can't find your router listed as on the router database, get another router that is!
