@@ -112,6 +112,8 @@ Sign up at opendns.com, select "Home", and "Parental Controls". Sign up with you
 
 - Under Router IP, set the Local DNS to 208.67.222.222
 
+- Under Network Address Server Settings (DHCP), set the Static DNS1 to 208.67.222.222, and Static DNS2 to 208.67.220.220
+
 (The DNS server for OpenDNS is listed on their website, but is usually 208.67.220.220)
 
 - apply settings.
