@@ -183,9 +183,13 @@ Enable both DNSMasq and Local DNS options
 
 In the Additional DNSMasq Options text box, enter:
     no-resolv
+
     strict-order
+
     server=208.67.222.222
+
     server=208.67.222.220
+
 
 b)
 Go to the Administration tab on your DD-WRT gateway page.
