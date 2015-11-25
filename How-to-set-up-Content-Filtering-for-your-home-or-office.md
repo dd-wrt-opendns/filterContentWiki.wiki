@@ -92,6 +92,7 @@ This depends on how you previously connected your router to the internet. You wa
 Your DD-WRT router can now be accessed via http://192.168.1.1/
 
 a) When you log in for the first time, it strongly recommends you set a new username and password. Do so.
+To log in, connect to the DD-WRT router with an ethernet cable, and then go to your browser and type in the address (192.168.1.1)
 
 b) Set up your router to have access to the internet. 
 
