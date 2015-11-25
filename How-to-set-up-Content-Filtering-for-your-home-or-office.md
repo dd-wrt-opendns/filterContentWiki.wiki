@@ -182,13 +182,14 @@ Go to Services tab » Services sub tab » Services Management section » DNSMasq
 Enable both DNSMasq and Local DNS options
 
 In the Additional DNSMasq Options text box, enter:
+    
     no-resolv
 
     strict-order
 
     server=208.67.222.222
 
-    server=208.67.222.220
+    server=208.67.220.220
 
 
 b)
@@ -228,4 +229,25 @@ Then wait 3 minutes, and try go to facebook.com. You should not be able to acces
 If you like, you can then test trying to go to other objectionable sites, but once it filters anything, it basically works on any of the filters you enabled.
 
 You win. The end.
+
+
+####11) Optional
+
+At this point, you have a router that forces all traffic to use OpenDNS. However, you may need to disable any existing wireless systems or at least change their wifi security key to make them unavailable to users in your home. If you did not set up wireless on your opendns router, you can do that now as well.
+
+Enable wireless on your OpenDNS router:
+
+192.168.1.1
+
+Wireless->Basic Settings-> Choose a name for your network
+
+Wireless->Wireless Security-> Choose a type of security (WPA) and type in a password (key).
+
+
+
+Now you need to change the password on your old wireless.
+
+Plug physically in to the original cable modem using an ethernet cable.
+
+The cable modem has it's own address, such as 192.168.0.1.  Change the password.  Change the network wireless key.
 
